@@ -1,0 +1,14 @@
+[
+    {
+        "name": "SW1",
+        "ip": "192.168.1.2",
+        "device_type": "Switch",
+        "status": "Offline"
+    },
+    {
+        "name": "FW1",
+        "ip": "1.1.1.1",
+        "device_type": "router",
+        "status": "Offline"
+    }
+]
