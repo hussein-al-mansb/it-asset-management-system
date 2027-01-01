@@ -63,3 +63,7 @@ This is a learning project, not a production asset-management platform. Device s
 ## Author
 
 Hussain Almanab — [GitHub](https://github.com/hussein-al-mansb)
+
+## Learning Status
+
+Python fundamentals completed.
