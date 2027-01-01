@@ -14,6 +14,7 @@ while True:
     print("5. Delete device")
     print("6. Generate report")
     print("7. Exit")
+
     try:
         Enter = int(input("Enter your choice: "))
 
@@ -44,7 +45,7 @@ while True:
 
     elif Enter == 3:
         found = False
-        n_d = input("Enter the name of the device you'r looking for: ")
+        n_d = input("Enter the name of the device you're looking for: ")
 
         for S in devices:
             if S.name == n_d:
@@ -68,8 +69,8 @@ while True:
                 try:
                     ch = int(input("What do you want to change in this device? pick a number "))
                 except ValueError:
-                 print("Invalid choice, please enter a number")
-                 break
+                    print("Invalid choice, please enter a number")
+                    break
                 if ch == 1:
                     nram = (input("What is the new IP? "))
                     U.ip = nram
@@ -92,10 +93,10 @@ while True:
                     print("Device updated successfully")
 
                 else:
-                    print("wrong enttiring")
+                    print("wrong entry")
                 break
         if not found:
-                    print("Device not found")
+            print("Device not found")
 
     elif Enter == 5:
         dn = input("What is the name of the device you want to remove? ")
@@ -110,6 +111,7 @@ while True:
                 break
         if not found:
                 print("Device not found")
+
     elif Enter == 6:
         total = len(devices)
         online = 0
@@ -132,5 +134,3 @@ while True:
 
     else:
         print("Invalid choice, please try again")
-
-

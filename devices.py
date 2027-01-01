@@ -11,12 +11,11 @@ class Device:
         print(f"Type: {self.device_type}")
         print(f"Status: {self.status}")
 
-
     def to_dict(self):
         data = {
-           "name" : self.name,
-            "ip" : self.ip,
-            "device_type" : self.device_type,
-            "status" : self.status
-              }   
+            "name": self.name,
+            "ip": self.ip,
+            "device_type": self.device_type,
+            "status": self.status
+        }
         return data
